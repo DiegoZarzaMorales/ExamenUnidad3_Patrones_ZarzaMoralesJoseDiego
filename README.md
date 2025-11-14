@@ -7,4 +7,4 @@ Alumno: Diego Zarza Morales
 Proyecto: Sistema de seguimiento de habitos con logros decorados
 
 Descripción breve:
-En este proyecto 
+En este proyecto hacemos un programa en donde sea un seguimiento de habitos los cuales el usuario tambien puede agregar en vez de usar los predefinidos, con un sistema de logros por realizarlos

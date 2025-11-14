@@ -12,3 +12,4 @@ C:\Users\josez\Documents\PracticasPatronesDeDisenoDZ\Unidad3\Examen\src\obj\Debu
 C:\Users\josez\Documents\PracticasPatronesDeDisenoDZ\Unidad3\Examen\src\obj\Debug\net9.0\src.pdb
 C:\Users\josez\Documents\PracticasPatronesDeDisenoDZ\Unidad3\Examen\src\obj\Debug\net9.0\src.genruntimeconfig.cache
 C:\Users\josez\Documents\PracticasPatronesDeDisenoDZ\Unidad3\Examen\src\obj\Debug\net9.0\ref\src.dll
+C:\Users\josez\Documents\PracticasPatronesDeDisenoDZ\Unidad3\Examen\src\obj\Debug\net9.0\src.sourcelink.json
